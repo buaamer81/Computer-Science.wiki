@@ -2,7 +2,7 @@
 
 ## Course Topics
 
-* [[Functions]]
+* [[Functions:]]
 * [[Limits]]
 * [[Continuity]]
 * [[Derivatives]]
